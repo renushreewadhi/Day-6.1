@@ -1,0 +1,54 @@
+<div class="container mt-3">
+
+  <button class="btn btn-dark mb-3"
+          (click)="toggleTheme()">
+
+    Toggle Theme
+
+  </button>
+
+  <h1>Employee Management System</h1>
+
+  <button class="btn btn-primary m-1"
+          (click)="show('list')">
+
+    Employee List
+
+  </button>
+
+  <button class="btn btn-success m-1"
+          (click)="show('add')">
+
+    Add Employee
+
+  </button>
+
+  <button class="btn btn-warning m-1"
+          (click)="show('dashboard')">
+
+    Dashboard
+
+  </button>
+
+  <button class="btn btn-info m-1"
+          (click)="show('upload')">
+
+    Bulk Upload
+
+  </button>
+
+  <hr>
+
+  <app-employee-list *ngIf="currentView === 'list'">
+  </app-employee-list>
+
+  <app-employee-add *ngIf="currentView === 'add'">
+  </app-employee-add>
+
+  <app-dashboard *ngIf="currentView === 'dashboard'">
+  </app-dashboard>
+
+  <app-bulk-upload *ngIf="currentView === 'upload'">
+  </app-bulk-upload>
+
+</div>
